@@ -25,7 +25,7 @@ export const experience = [
     ],
   },
   {
-    period: 'May 2026 - October 2026',
+    period: 'May 2026 - Present',
     role: 'Geospatial Data Science Intern',
     organisation: 'Interspatial Technologies (SIWES)',
     location: 'Ikeja, Lagos, Nigeria',
